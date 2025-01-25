@@ -4,4 +4,4 @@
 
 # Acta de constitución
 
-[Acta de constitución] https://uniandes-my.sharepoint.com/:w:/g/personal/ja_alarcon2_uniandes_edu_co/EYzuvlESJjhJssKdSjvoF60Byt870XSGDu4dai4Vmdazug?e=UsikOE
+[Acta de constitución](https://uniandes-my.sharepoint.com/:w:/g/personal/ja_alarcon2_uniandes_edu_co/EYzuvlESJjhJssKdSjvoF60Byt870XSGDu4dai4Vmdazug?e=UsikOE)
