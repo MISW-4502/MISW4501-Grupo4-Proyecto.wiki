@@ -1,12 +1,12 @@
 # Integrantes
 
-_Jhosmary _Alarcón_
+_Jhosmary_ _Alarcón_
 
 _Erik_ _Olier_
 
-_David_ _Caycedo _
+_David_ _Caycedo_
 
-_Javier_ _Acevedo _
+_Javier_ _Acevedo_
 
 # Enunciado proyecto
 
