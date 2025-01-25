@@ -1,3 +1,10 @@
+# Integrantes
+
+_Jhosmary Alarcón _
+_Erik Olier _
+_David Caycedo _
+_Javier Acevedo _
+
 # Enunciado proyecto
 
 [MISW4501-202511-Proyecto.pdf](https://github.com/user-attachments/files/18544333/MISW4501-202511-Proyecto.pdf)
