@@ -1,8 +1,10 @@
 # Integrantes
-
 _Jhosmary Alarcón _
+
 _Erik Olier _
+
 _David Caycedo _
+
 _Javier Acevedo _
 
 # Enunciado proyecto
