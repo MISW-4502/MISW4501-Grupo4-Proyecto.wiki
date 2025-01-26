@@ -24,11 +24,11 @@ Word:
 [Acta de constitución](https://uniandes-my.sharepoint.com/:w:/g/personal/ja_alarcon2_uniandes_edu_co/EYzuvlESJjhJssKdSjvoF60Byt870XSGDu4dai4Vmdazug?e=UsikOE)
 
 Pdf:
-[Acta de constitución](https://uniandes-my.sharepoint.com/:w:/g/personal/ja_alarcon2_uniandes_edu_co/EYzuvlESJjhJssKdSjvoF60Byt870XSGDu4dai4Vmdazug?e=UsikOE)
+[Acta de constitución](https://uniandes-my.sharepoint.com/:b:/g/personal/ja_alarcon2_uniandes_edu_co/ESpFV-oQDlBEjQ2TUQdb2acBtqwIU6hhIPMzqNxrgaE8Xw?e=p9Zu0o)
 
 ## Tablero
 
-[Tablero](https://github.com/users/jhosalarcon/projects/5/views/1)
+[Tablero](https://github.com/users/jhosalarcon/projects/5/views/6)
 
 
 | Epicas web | Features web |
