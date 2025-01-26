@@ -11,6 +11,13 @@
 
 [MISW4501-202511-Proyecto.pdf](https://github.com/user-attachments/files/18544333/MISW4501-202511-Proyecto.pdf)
 
+
+
+***
+
+# Semana 1
+
+
 ## Acta de constitución
 
 Word:
@@ -39,3 +46,7 @@ Pdf:
 | Modulo tendero  | Gestión autónoma de pedido  | 
 | Modulo tendero  | Pago de pedido  | 
 | Modulo tendero  | Consulta y rastreo de pedido  | 
+
+
+
+***
