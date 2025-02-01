@@ -1,5 +1,3 @@
-# Semana 2
-
 ## Documento del alcance 
 
 [Documento del alcance](https://github.com/users/jhosalarcon/projects/5/views/6)
