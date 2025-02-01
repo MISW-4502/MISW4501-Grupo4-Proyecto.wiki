@@ -25,3 +25,18 @@
 ## Video de evidencias semana 2
 
 [Video](https://github.com/users/jhosalarcon/projects/5)
+
+## Vision de arquitectura 
+
+### Problema de negocio a resolver  
+
+CCP busca diseñar un nuevo sistema de apoyo para las áreas de compras, ventas y logística. El objetivo principal es ofrecer al área de compras un módulo unificado que permita registrar a los fabricantes a nivel internacional, optimizando la negociación en volumen y la gestión de inventarios el nuevo sistema deberá: 
+
+* Centralizar el registro de fabricantes y productos, permitiendo el registro tanto individual como masivo con todas las características necesarias. 
+* Definir y gestionar las condiciones comerciales, legales y tributarias de los productos en cada país. 
+* Integrarse con los sistemas de inventarios y ventas para determinar las cantidades óptimas de productos a adquirir. 
+* Implementar un algoritmo de optimización de compras que considere inventarios, ventas proyectadas y eventos futuros para calcular la cantidad óptima a comprar
+
+### Objetivos del stakeholders 
+
+
