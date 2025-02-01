@@ -73,7 +73,7 @@ Pdf:
 
 ## Modelo de contexto
 
-[modelo de contexto](https://github.com/jhosalarcon/MISW4501-Grupo4-Proyecto/wiki/Modelo-de-contexto)
+[Modelo de contexto](https://github.com/jhosalarcon/MISW4501-Grupo4-Proyecto/wiki/Modelo-de-contexto)
 
 ## Board del proyecto actualizado
 
