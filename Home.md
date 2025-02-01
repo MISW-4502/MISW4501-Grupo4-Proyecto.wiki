@@ -47,6 +47,6 @@ Pdf:
 | Modulo tendero  | Pago de pedido  | 
 | Modulo tendero  | Consulta y rastreo de pedido  | 
 
-
-
 ***
+
+# Semana 2
