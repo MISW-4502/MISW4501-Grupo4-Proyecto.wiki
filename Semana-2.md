@@ -134,4 +134,9 @@ Se estima que se va a dedicar unas 8 horas diarias y hay un máximo de 4 persona
 |Dev 3 | Backend (Flask, Django, Node.js, etc.)|
 |Dev 4 | QA + Arquitectura + DevOps|
 
+### Modelo de contexto
+### Modelo de dominio
+### Modelo de componentes
+### Modelo de despliegue
+
 
