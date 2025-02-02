@@ -107,8 +107,12 @@ Se estima que se va a dedicar unas 8 horas diarias y hay un máximo de 4 persona
 |Dev 4 | QA + Arquitectura + DevOps|
 
 ### Modelo de contexto
+![image](https://github.com/user-attachments/assets/bb4576b4-198c-432d-b3b9-9df510e3f925)
 ### Modelo de dominio
+![image](https://github.com/user-attachments/assets/bb4576b4-198c-432d-b3b9-9df510e3f925)
 ### Modelo de componentes
+![image](https://github.com/user-attachments/assets/bb4576b4-198c-432d-b3b9-9df510e3f925)
 ### Modelo de despliegue
+![image](https://github.com/user-attachments/assets/bb4576b4-198c-432d-b3b9-9df510e3f925)
 
 
