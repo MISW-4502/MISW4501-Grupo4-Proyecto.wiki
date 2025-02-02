@@ -37,6 +37,13 @@ CCP busca diseñar un nuevo sistema de apoyo para las áreas de compras, ventas 
 * Integrarse con los sistemas de inventarios y ventas para determinar las cantidades óptimas de productos a adquirir. 
 * Implementar un algoritmo de optimización de compras que considere inventarios, ventas proyectadas y eventos futuros para calcular la cantidad óptima a comprar
 
-### Objetivos del stakeholders 
+## Objetivos del stakeholders 
 
-
+### Director de CCP 
+| Objetivo | Descripción |
+|----------|----------|
+| Crecimiento de mercado    | Crecer un 3% anual en los próximos 4 año   | 
+| Cobertura geográfica    | Llegar a las zonas más remotas de cada país donde está presente CCP    | 
+| Reducción de errores de distribución    | Reducir los costos de inconformidades de clientes en un 10% en los próximos 2 años    |  
+| Reducción de pérdidas por perecederos    | Reducir las pérdidas por perecederos vencidos en un 60%   | 
+| Optimización del inventario   | Reducir el exceso de productos no demandados y asegurarse de tener suficiente stock de productos populares  | 
