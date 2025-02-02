@@ -47,3 +47,27 @@ CCP busca diseñar un nuevo sistema de apoyo para las áreas de compras, ventas 
 | Reducción de errores de distribución    | Reducir los costos de inconformidades de clientes en un 10% en los próximos 2 años    |  
 | Reducción de pérdidas por perecederos    | Reducir las pérdidas por perecederos vencidos en un 60%   | 
 | Optimización del inventario   | Reducir el exceso de productos no demandados y asegurarse de tener suficiente stock de productos populares  | 
+
+### Director de Compras
+| Objetivo | Descripción |
+|----------|----------|
+| Optimizar las compras e importaciones | Evitar la sobrecompra de productos de baja rotación y asegurar que se realicen compras eficientes basadas en la demanda real    | 
+| Mejorar la visibilidad del inventario | Tener un sistema que permita conocer en tiempo real el estado del inventario    | 
+| Reducir las pérdidas por perecederos     | Asegurar el respeto de la cadena de frío y el control de fechas de vencimiento para evitar pérdidas innecesarias |  
+| Optimizar las relaciones con proveedores     | Tener una visibilidad más clara de los productos ofrecidos por los fabricantes   | 
+
+### Director de Ventas CCP 
+| Objetivo | Descripción |
+|----------|----------|
+| Proveer herramientas eficientes a la fuerza de ventas     | Implementar sistemas que permitan a la fuerza de ventas tener acceso a información en tiempo real sobre el inventario, la disponibilidad de productos, y las necesidades de los clientes.    | 
+| Optimizar la gestión de inventarios para cumplir con la demanda | Asegurar que la oferta de productos sea realista y que siempre haya suficientes existencias de productos para cumplir con las demandas de los clientes, reduciendo la venta de productos no disponibles     | 
+| Mejorar la entrega de productos     | Asegurar que los productos enviados estén en correctas cantidades y en buen estado. |  
+| Prepararse para eventos especiales     | Crear un sistema que permita prever y gestionar la demanda especial en eventos o situaciones de alta demanda para asegurar que la empresa pueda satisfacer las necesidades de los clientes durante estos picos de consumo   | 
+
+### Director de Logística 
+| Objetivo | Descripción |
+|----------|----------|
+| Tener un control total sobre los inventarios     | Obtener información en tiempo real sobre las cantidades, el estado y las fechas de vencimiento de los productos en la bodega para mejorar la gestión del inventario y evitar errores en los envíos    | 
+| Optimizar el proceso de preparación de envío     | Implementar un sistema que controle de forma precisa el proceso de picking, asegurando que se envíen productos correctos en las cantidades adecuadas     | 
+| Mejorar la planificación de las rutas de entrega     | Implementar un sistema de planificación de rutas para asegurar que las entregas sean más eficientes, puntuales y rentables|  
+| Garantizar la seguridad de los conductores y el manejo adecuado del dinero     | Desarrollar procedimientos para reducir riesgos de seguridad para los conductores y establecer un control claro sobre el dinero recibido de los clientes  | 
