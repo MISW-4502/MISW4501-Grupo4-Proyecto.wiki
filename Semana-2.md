@@ -1,6 +1,6 @@
 # Vision de arquitectura 
 
-### Problema de negocio a resolver  
+## Problema de negocio a resolver  
 
 CCP busca diseñar un nuevo sistema de apoyo para las áreas de compras, ventas y logística. El objetivo principal es ofrecer al área de compras un módulo unificado que permita registrar a los fabricantes a nivel internacional, optimizando la negociación en volumen y la gestión de inventarios el nuevo sistema deberá: 
 
