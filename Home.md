@@ -67,8 +67,7 @@ Pdf:
 
 [Documento de estrategia de pruebas docx](https://uniandes-my.sharepoint.com/:w:/g/personal/e_olierq_uniandes_edu_co/EdziLi9OL45Bgtwh8w4-begBnNdvvVUbtXGT1uCRAzQv-g?e=Ve23dv)
 
-[Documento de estrategia de pruebas pdf](https://github.com/user-attachments/files/18634848/Grupo4-Semana2-EstrategiaPruebas.pdf)
-
+[Documento de estrategia de pruebas pdf](https://github.com/user-attachments/files/18635277/Grupo4-Semana2-EstrategiaPruebas.pdf)
 
 ## Visión de arquitectura
 
