@@ -49,7 +49,11 @@ Pdf:
 
 ## Video de evidencias semana 1
 
-[Video](https://github.com/users/jhosalarcon/projects/5/views/6)
+[Video](https://uniandes.voicethread.com/myvoice/thread/29794429/168426409)
+
+## PDF de entrega semana 1
+
+[PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/ja_alarcon2_uniandes_edu_co/EUQN7l6fzidNuUEy3Ij_fDsBsVHLmjUAeD8PZ_MSPC1caQ?e=zDVQwa)
 
 ***
 
@@ -81,4 +85,9 @@ Pdf:
 
 ## Video de evidencias semana 2
 
-[Video](https://github.com/users/jhosalarcon/projects/5)
+[Video](https://uniandes.voicethread.com/myvoice/thread/29854960/168749308)
+
+## PDF de entrega semana 2
+
+[PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/ja_alarcon2_uniandes_edu_co/EYZ2-wQrnMpCjvjA_QRQrfwBomEplm2UWq5YLDqUoX6e3Q?e=UHPKQP)
+
