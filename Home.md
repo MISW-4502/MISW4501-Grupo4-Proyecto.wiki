@@ -71,7 +71,7 @@ Pdf:
 
 ## Visión de arquitectura
 
-[Visión de arquitectura](https://github.com/users/jhosalarcon/projects/5/views/6)
+[Visión de arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/ja_alarcon2_uniandes_edu_co/EUQN7l6fzidNuUEy3Ij_fDsBsVHLmjUAeD8PZ_MSPC1caQ?e=nBwXrU)
 
 ## Modelos de arquitectura
 
