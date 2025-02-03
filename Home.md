@@ -57,11 +57,11 @@ Pdf:
 
 ## Documento del alcance 
 
-[Documento del alcance](https://github.com/users/jhosalarcon/projects/5/views/6)
+[Documento del alcance](https://uniandes-my.sharepoint.com/:b:/g/personal/ja_alarcon2_uniandes_edu_co/EcMoiADbOGFPlG_Ffgp5IVABcUctyJBQ4Vij3jBlPBz8aQ?e=33jRaq)
 
 ## Hoja de trabajo con objetivos, restricciones,  requisitos de calidad  e historias de arquitectura en la plataforma escogida (GitHub)
 
-[Hoja de trabajo](https://github.com/users/jhosalarcon/projects/5/views/6)
+[Hoja de trabajo](https://uniandes-my.sharepoint.com/:b:/g/personal/ja_alarcon2_uniandes_edu_co/EUaf3ZbDvwtDomMGqzoGF08BSVE79PXip5xq-Bf0QIe5Fw?e=5U1VOd)
 
 ## Documento de estrategia de pruebas
 
@@ -71,9 +71,7 @@ Pdf:
 
 ## Visión de arquitectura
 
-[Visión de arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/ja_alarcon2_uniandes_edu_co/EUQN7l6fzidNuUEy3Ij_fDsBsVHLmjUAeD8PZ_MSPC1caQ?e=nBwXrU)
-
-## Modelos de arquitectura
+[Visión de arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/ja_alarcon2_uniandes_edu_co/EVwdLlkNJX9Dvqqz6UZUbHUBJ-UL24ZbL3UgofxND-uIHQ?e=2pxypb)
 
 [Modelos de arquitectura](https://github.com/jhosalarcon/MISW4501-Grupo4-Proyecto/wiki/Modelos-de-arquitectura)
 
