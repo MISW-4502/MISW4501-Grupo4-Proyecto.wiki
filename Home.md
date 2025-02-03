@@ -74,6 +74,10 @@ Pdf:
 
 [Visión de arquitectura](https://github.com/users/jhosalarcon/projects/5/views/6)
 
+## Modelos de arquitectura
+
+[Modelos de arquitectura](https://github.com/jhosalarcon/MISW4501-Grupo4-Proyecto/wiki/Modelos-de-arquitectura)
+
 ## Board del proyecto actualizado
 
 [Board del proyecto actualizado](https://github.com/users/jhosalarcon/projects/5)
