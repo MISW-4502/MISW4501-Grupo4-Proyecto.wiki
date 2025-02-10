@@ -91,3 +91,31 @@ Pdf:
 
 [PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/ja_alarcon2_uniandes_edu_co/EYZ2-wQrnMpCjvjA_QRQrfwBomEplm2UWq5YLDqUoX6e3Q?e=UHPKQP)
 
+***
+# Semana 3
+
+## Documento del alcance 
+
+
+## Hoja de trabajo escenarios de calidad en la que se incluyen al menos dos escenarios por requisito definido que  permitan validar posteriormente los ASR del proyecto
+
+
+
+## Documento con historias de usuario (alto nivel funcional y detalladas arquitectura) en la plataforma seleccionada. Priorización
+
+
+## Documento de estrategia de pruebas
+
+
+## Definición de frameworks y ambientes
+
+
+
+## Video de evidencias semana 3
+
+
+
+## PDF de entrega semana 3
+
+
+
