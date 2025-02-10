@@ -99,9 +99,11 @@ Pdf:
 
 ## Hoja de trabajo escenarios de calidad en la que se incluyen al menos dos escenarios por requisito definido que  permitan validar posteriormente los ASR del proyecto
 
-
+[Hoja de trabajo](https://uniandes-my.sharepoint.com/:w:/g/personal/ja_alarcon2_uniandes_edu_co/EYceQCGrR11JrAKGafoCh18BdDkwqaONgs7mNtDxYaWnCg?e=hJ1DHg)
 
 ## Documento con historias de usuario (alto nivel funcional y detalladas arquitectura) en la plataforma seleccionada. Priorización
+
+[Calculo de velocidad](https://github.com/user-attachments/files/18727464/Calculo.de.velocidad.xlsx)
 
 
 ## Documento de estrategia de pruebas
