@@ -94,8 +94,6 @@ Pdf:
 ***
 # Semana 3
 
-## Documento del alcance 
-
 
 ## Hoja de trabajo escenarios de calidad en la que se incluyen al menos dos escenarios por requisito definido que  permitan validar posteriormente los ASR del proyecto
 
