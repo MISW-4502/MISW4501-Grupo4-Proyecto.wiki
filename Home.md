@@ -106,14 +106,15 @@ Pdf:
 
 ## Documento de estrategia de pruebas
 
+[Estrategia de pruebas](https://github.com/user-attachments/files/18727437/estrategia.de.pruebas.grupo.4.semana.3.pdf)
 
 ## Definición de frameworks y ambientes
 
-
+[Definición de frameworks](https://github.com/user-attachments/files/18727442/Grupo.4.-.definicion.de.frameworks.y.ambientes.pdf)
 
 ## Video de evidencias semana 3
 
-
+[Video ](https://uniandes.voicethread.com/myvoice/thread/29912469/169065031)
 
 ## PDF de entrega semana 3
 
