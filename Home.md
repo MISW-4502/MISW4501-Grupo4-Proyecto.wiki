@@ -120,3 +120,34 @@ Pdf:
 
 [Grupo4-Semana3.pdf](https://github.com/user-attachments/files/18727511/Grupo4-Semana3.pdf)
 
+
+***
+# Semana 4
+
+
+## Hoja de trabajo con modelos de arquitectura, patrones detallados y experimento.
+
+[Hoja de trabajo](https://uniandes-my.sharepoint.com/:p:/g/personal/ja_alarcon2_uniandes_edu_co/EVlMPPZkRBRCiS_GLsIQYycBZ3UU236_gZLS2MNNiQXIaA?e=Xbu7qV)
+
+## Calculo de velocidad ajustado
+
+Pendiente [Calculo de velocidad ajustado](https://github.com/user-attachments/files/18727464/Calculo.de.velocidad.xlsx)
+
+
+## Estrategia refinada de pruebas
+
+Pendiente [Estrategia de pruebas](https://github.com/user-attachments/files/18727437/estrategia.de.pruebas.grupo.4.semana.3.pdf)
+
+## Actualización del plan de trabajo y tablero 
+Se creó un nuevo tablero para el plan de trabajo:
+
+[Definición de frameworks](https://github.com/user-attachments/files/18727442/Grupo.4.-.definicion.de.frameworks.y.ambientes.pdf)
+
+## Video de evidencias semana 4
+
+Pendiente [Video](https://uniandes.voicethread.com/myvoice/thread/29912469/169065031)
+
+## PDF de entrega semana 4
+
+[Pendiente Grupo4-Semana4.pdf](https://github.com/user-attachments/files/18727511/Grupo4-Semana3.pdf)
+
