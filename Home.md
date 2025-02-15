@@ -131,8 +131,7 @@ Pdf:
 
 ## Calculo de velocidad ajustado
 
-Pendiente [Calculo de velocidad ajustado](https://github.com/user-attachments/files/18727464/Calculo.de.velocidad.xlsx)
-
+[Calculo de velocidad ajustado](https://uniandes-my.sharepoint.com/:x:/g/personal/ja_alarcon2_uniandes_edu_co/EdRguQ-aGHdIvGUuu5O_j4cBkvoqoNy8MBuNTJzEGAcnZA?e=pZhBCK)
 
 ## Estrategia refinada de pruebas
 
@@ -141,7 +140,7 @@ Pendiente [Estrategia de pruebas](https://github.com/user-attachments/files/1872
 ## Actualización del plan de trabajo y tablero 
 Se creó un nuevo tablero para el plan de trabajo:
 
-[Definición de frameworks](https://github.com/user-attachments/files/18727442/Grupo.4.-.definicion.de.frameworks.y.ambientes.pdf)
+[Actividades](https://github.com/users/jhosalarcon/projects/6/views/1)
 
 ## Video de evidencias semana 4
 
@@ -149,5 +148,5 @@ Pendiente [Video](https://uniandes.voicethread.com/myvoice/thread/29912469/16906
 
 ## PDF de entrega semana 4
 
-[Pendiente Grupo4-Semana4.pdf](https://github.com/user-attachments/files/18727511/Grupo4-Semana3.pdf)
+Pendiente [Grupo4-Semana4.pdf](https://github.com/user-attachments/files/18727511/Grupo4-Semana3.pdf)
 
