@@ -140,6 +140,7 @@ Pendiente [Estrategia de pruebas](https://github.com/user-attachments/files/1872
 ## Actualización del plan de trabajo y tablero 
 Se creó un nuevo tablero para las actividades:
 [Actividades](https://github.com/users/jhosalarcon/projects/6/views/1)
+
 Y se mantiene este tablero solo para las HUs:
 [Tablero](https://github.com/users/jhosalarcon/projects/5)
 
@@ -148,6 +149,5 @@ Y se mantiene este tablero solo para las HUs:
 Pendiente [Video](https://uniandes.voicethread.com/myvoice/thread/29912469/169065031)
 
 ## PDF de entrega semana 4
-
-Pendiente [Grupo4-Semana4.pdf](https://github.com/user-attachments/files/18727511/Grupo4-Semana3.pdf)
+Pendiente poner ultimos links [Grupo4-Semana4.pdf](https://uniandes-my.sharepoint.com/:w:/g/personal/ja_alarcon2_uniandes_edu_co/Eb1tua8iFOVJpx9u7kC-Jd0B7dr4XbVGocK9M0J3xP_khw?e=aueMW8)
 
