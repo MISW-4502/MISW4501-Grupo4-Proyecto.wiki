@@ -138,9 +138,10 @@ Pdf:
 Pendiente [Estrategia de pruebas](https://github.com/user-attachments/files/18727437/estrategia.de.pruebas.grupo.4.semana.3.pdf)
 
 ## Actualización del plan de trabajo y tablero 
-Se creó un nuevo tablero para el plan de trabajo:
-
+Se creó un nuevo tablero para las actividades:
 [Actividades](https://github.com/users/jhosalarcon/projects/6/views/1)
+Y se mantiene este tablero solo para las HUs:
+[Tablero](https://github.com/users/jhosalarcon/projects/5)
 
 ## Video de evidencias semana 4
 
