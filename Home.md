@@ -135,7 +135,8 @@ Pdf:
 
 ## Estrategia refinada de pruebas
 
-Pendiente [Estrategia de pruebas](https://github.com/user-attachments/files/18727437/estrategia.de.pruebas.grupo.4.semana.3.pdf)
+[Estrategia de pruebas docx](https://uniandes-my.sharepoint.com/:w:/g/personal/e_olierq_uniandes_edu_co/EdziLi9OL45Bgtwh8w4-begBnNdvvVUbtXGT1uCRAzQv-g?e=e5S2Ft)
+[Grupo4-Semana4-EstrategiaPruebas.pdf](https://github.com/user-attachments/files/18817255/Grupo4-Semana4-EstrategiaPruebas.pdf)
 
 ## Actualización del plan de trabajo y tablero 
 Se creó un nuevo tablero para las actividades:
