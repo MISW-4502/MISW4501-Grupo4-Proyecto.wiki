@@ -175,7 +175,7 @@ Desde la página 18 a la 35: [Documento](https://uniandes-my.sharepoint.com/:p:/
 
 ## Video de evidencias semana 5
 
-[Video]()
+[Video](https://uniandes.voicethread.com/myvoice/thread/29993697/169520939)
 
 ## PDF de entrega semana 5
 [Grupo4-Semana5](https://uniandes-my.sharepoint.com/:w:/g/personal/ja_alarcon2_uniandes_edu_co/EZj2FjDHW3VEqaX-I7z-YpEBgR9ed9D6pZW8WNn_BGBJ0A?e=HeD5rI)
