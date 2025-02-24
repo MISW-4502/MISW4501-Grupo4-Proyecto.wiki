@@ -168,10 +168,9 @@ Y se mantiene este tablero solo para las HUs:
 [Grupo4-Semana5-EstrategiaPruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/ja_alarcon2_uniandes_edu_co/EVPn04tGEBVKre0hc_lS-9QBzpWPpW8TZ4_el9r2RZXvzg?e=vRLaK0)
 
 ## Actualización del plan de trabajo y tablero 
-Se creó un nuevo tablero para las actividades:
+
 [Actividades](https://github.com/users/jhosalarcon/projects/6/views/1)
 
-Y se mantiene este tablero solo para las HUs:
 [Tablero](https://github.com/users/jhosalarcon/projects/5)
 
 ## Video de evidencias semana 5
