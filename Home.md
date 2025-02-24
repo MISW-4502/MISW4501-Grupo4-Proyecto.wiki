@@ -165,7 +165,7 @@ Y se mantiene este tablero solo para las HUs:
 [Documento]()
 
 ## Documento refinado de estrategia de pruebas
-[Grupo4-Semana4-EstrategiaPruebas.pdf](https://github.com/user-attachments/files/18817255/Grupo4-Semana4-EstrategiaPruebas.pdf)
+[Grupo4-Semana5-EstrategiaPruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/ja_alarcon2_uniandes_edu_co/EVPn04tGEBVKre0hc_lS-9QBzpWPpW8TZ4_el9r2RZXvzg?e=vRLaK0)
 
 ## Actualización del plan de trabajo y tablero 
 Se creó un nuevo tablero para las actividades:
