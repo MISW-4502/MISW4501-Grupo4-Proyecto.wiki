@@ -180,3 +180,37 @@ Desde la página 18 a la 35: [Documento](https://uniandes-my.sharepoint.com/:p:/
 ## PDF de entrega semana 5
 [Grupo4-Semana5](https://uniandes-my.sharepoint.com/:w:/g/personal/ja_alarcon2_uniandes_edu_co/EZj2FjDHW3VEqaX-I7z-YpEBgR9ed9D6pZW8WNn_BGBJ0A?e=HeD5rI)
 
+
+
+***
+# Semana 6
+
+## Informe de avance de la ejecución de los experimentos de arquitectura sobre validación atributos de calidad   
+
+[InformeSemana6.docx](https://uniandes-my.sharepoint.com/:w:/g/personal/ja_alarcon2_uniandes_edu_co/EUNmmQQd8dRBodd5DR_G21cBJlHMko0dfIgtNjP2z_DjSA?e=oqnMBV)
+
+## Avance del prototipo  (mockup) web/móvil. 
+
+https://www.figma.com/design/AGAKOP0rKspXYgdbi2EPbC/Proyecto-de-grado?node-id=2-2&t=nUIA0S28ZFP5ls4s-1 
+
+Page 1: Design system 
+
+Page 2: Web/Movil 
+
+## Actualización del documento de arquitectura (si aplica) 
+
+Si aplica: [Semana6-Grupo4.pptx](https://uniandes-my.sharepoint.com/:p:/g/personal/ja_alarcon2_uniandes_edu_co/EVT2fV-Fsr1Bt_iadz5iSfEBE4N6-ihq8xrAuQoxgiv--w?e=FCx8j0)
+
+## Actualización del plan de trabajo y tablero 
+
+[Actividades](https://github.com/users/jhosalarcon/projects/6/views/1)
+
+[Tablero](https://github.com/users/jhosalarcon/projects/5)
+
+## Video de evidencias semana 6
+
+[Video](https://uniandes.voicethread.com/myvoice/thread/30031795/169763839 )
+
+## PDF de entrega semana 6
+[Grupo4-Semana6](https://uniandes-my.sharepoint.com/:w:/g/personal/ja_alarcon2_uniandes_edu_co/EW6Pvl5t2ZpIvcsFb5BFAosBkD2nny0Axb3r5BwEJWijdQ?e=di2rMx)
+
